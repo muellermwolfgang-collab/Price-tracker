@@ -221,3 +221,11 @@
   site: https://www.alternate.de
   active: true
   added_by: scout
+
+# found by scout 2026-11-29
+- product: Logitech MX Master 4
+  shop: MediaMarkt
+  url: https://www.mediamarkt.de/de/product/_logitech-mx-master-4-graphite-maus-graphite-162759389.html
+  site: https://www.mediamarkt.de
+  active: true
+  added_by: scout
