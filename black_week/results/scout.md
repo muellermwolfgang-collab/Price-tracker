@@ -1,10 +1,6 @@
 # Black Week – Shop-Suche
 
-Stand: 29.11.2026 14:34 Uhr (Europe/Berlin)
-
-## Neu hinzugefügt
-
-- Logitech MX Master 4 bei MediaMarkt: 89,99 € – [Link](https://www.mediamarkt.de/de/product/_logitech-mx-master-4-graphite-maus-graphite-162759389.html)
+Stand: 30.11.2026 16:47 Uhr (Europe/Berlin)
 
 ## Übersicht
 
@@ -74,7 +70,7 @@ Stand: 29.11.2026 14:34 Uhr (Europe/Berlin)
 | Eve Thermo 5. Gen. 3er | OTTO | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | rebuy | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | refurbed | – nicht gefunden |
-| Eve Thermo 5. Gen. 3er | Saturn | ⛔ blockiert |
+| Eve Thermo 5. Gen. 3er | Saturn | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | tink | ✔ schon in targets.yaml |
 | Eve Thermo 5. Gen. 3er | toom | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | XXXLutz | – nicht gefunden |
@@ -142,7 +138,7 @@ Stand: 29.11.2026 14:34 Uhr (Europe/Berlin)
 | HomePod 2. Gen. | OTTO | – nicht gefunden |
 | HomePod 2. Gen. | rebuy | – nicht gefunden |
 | HomePod 2. Gen. | refurbed | – nicht gefunden |
-| HomePod 2. Gen. | Saturn | ⛔ blockiert |
+| HomePod 2. Gen. | Saturn | – nicht gefunden |
 | HomePod 2. Gen. | tink | ✔ schon in targets.yaml |
 | HomePod 2. Gen. | toom | – nicht gefunden |
 | HomePod 2. Gen. | XXXLutz | – nicht gefunden |
@@ -176,7 +172,7 @@ Stand: 29.11.2026 14:34 Uhr (Europe/Berlin)
 | LG StanbyME 2 Max | OTTO | – nicht gefunden |
 | LG StanbyME 2 Max | rebuy | – nicht gefunden |
 | LG StanbyME 2 Max | refurbed | – nicht gefunden |
-| LG StanbyME 2 Max | Saturn | ⛔ blockiert |
+| LG StanbyME 2 Max | Saturn | – nicht gefunden |
 | LG StanbyME 2 Max | tink | – nicht gefunden |
 | LG StanbyME 2 Max | toom | – nicht gefunden |
 | LG StanbyME 2 Max | XXXLutz | – nicht gefunden |
@@ -248,6 +244,40 @@ Stand: 29.11.2026 14:34 Uhr (Europe/Berlin)
 | Logitech MX Master 3S | tink | – nicht gefunden |
 | Logitech MX Master 3S | toom | – nicht gefunden |
 | Logitech MX Master 3S | XXXLutz | – nicht gefunden |
+| Logitech MX Master 4 | Alternate | ✔ schon in targets.yaml |
+| Logitech MX Master 4 | asgoodasnew | – nicht gefunden |
+| Logitech MX Master 4 | Back Market | ⛔ blockiert |
+| Logitech MX Master 4 | BAUHAUS | – nicht gefunden |
+| Logitech MX Master 4 | billiger.de | – nicht gefunden |
+| Logitech MX Master 4 | Check24 | – nicht gefunden |
+| Logitech MX Master 4 | Clevertronic | – nicht gefunden |
+| Logitech MX Master 4 | computeruniverse | – nicht gefunden |
+| Logitech MX Master 4 | Conrad | – nicht gefunden |
+| Logitech MX Master 4 | Cyberport | – nicht gefunden |
+| Logitech MX Master 4 | EURONICS | – nicht gefunden |
+| Logitech MX Master 4 | expert | ⛔ blockiert |
+| Logitech MX Master 4 | Galaxus | – nicht gefunden |
+| Logitech MX Master 4 | Geizhals | – nicht gefunden |
+| Logitech MX Master 4 | Globus Baumarkt | – nicht gefunden |
+| Logitech MX Master 4 | hagebau | – nicht gefunden |
+| Logitech MX Master 4 | home24 | – nicht gefunden |
+| Logitech MX Master 4 | HORNBACH | – nicht gefunden |
+| Logitech MX Master 4 | Höffner | – nicht gefunden |
+| Logitech MX Master 4 | idealo | – nicht gefunden |
+| Logitech MX Master 4 | Kaufland | – nicht gefunden |
+| Logitech MX Master 4 | LG.de | – nicht gefunden |
+| Logitech MX Master 4 | MediaMarkt | ✔ schon in targets.yaml |
+| Logitech MX Master 4 | Mindfactory | – nicht gefunden |
+| Logitech MX Master 4 | moebel.de | – nicht gefunden |
+| Logitech MX Master 4 | notebooksbilliger.de | – nicht gefunden |
+| Logitech MX Master 4 | OBI | – nicht gefunden |
+| Logitech MX Master 4 | OTTO | – nicht gefunden |
+| Logitech MX Master 4 | rebuy | – nicht gefunden |
+| Logitech MX Master 4 | refurbed | – nicht gefunden |
+| Logitech MX Master 4 | Saturn | ✔ schon in targets.yaml |
+| Logitech MX Master 4 | tink | – nicht gefunden |
+| Logitech MX Master 4 | toom | – nicht gefunden |
+| Logitech MX Master 4 | XXXLutz | – nicht gefunden |
 | Venjakob Kalea | Alternate | – nicht gefunden |
 | Venjakob Kalea | asgoodasnew | – nicht gefunden |
 | Venjakob Kalea | Back Market | ⛔ blockiert |
@@ -278,41 +308,7 @@ Stand: 29.11.2026 14:34 Uhr (Europe/Berlin)
 | Venjakob Kalea | OTTO | – nicht gefunden |
 | Venjakob Kalea | rebuy | – nicht gefunden |
 | Venjakob Kalea | refurbed | – nicht gefunden |
-| Venjakob Kalea | Saturn | ⛔ blockiert |
+| Venjakob Kalea | Saturn | – nicht gefunden |
 | Venjakob Kalea | tink | – nicht gefunden |
 | Venjakob Kalea | toom | – nicht gefunden |
 | Venjakob Kalea | XXXLutz | – nicht gefunden |
-| Logitech MX Master 4 | Alternate | ✔ schon in targets.yaml |
-| Logitech MX Master 4 | asgoodasnew | – nicht gefunden |
-| Logitech MX Master 4 | Back Market | ⛔ blockiert |
-| Logitech MX Master 4 | BAUHAUS | – nicht gefunden |
-| Logitech MX Master 4 | billiger.de | – nicht gefunden |
-| Logitech MX Master 4 | Check24 | – nicht gefunden |
-| Logitech MX Master 4 | Clevertronic | – nicht gefunden |
-| Logitech MX Master 4 | computeruniverse | – nicht gefunden |
-| Logitech MX Master 4 | Conrad | – nicht gefunden |
-| Logitech MX Master 4 | Cyberport | – nicht gefunden |
-| Logitech MX Master 4 | EURONICS | – nicht gefunden |
-| Logitech MX Master 4 | expert | ⛔ blockiert |
-| Logitech MX Master 4 | Galaxus | – nicht gefunden |
-| Logitech MX Master 4 | Geizhals | – nicht gefunden |
-| Logitech MX Master 4 | Globus Baumarkt | – nicht gefunden |
-| Logitech MX Master 4 | hagebau | – nicht gefunden |
-| Logitech MX Master 4 | home24 | – nicht gefunden |
-| Logitech MX Master 4 | HORNBACH | – nicht gefunden |
-| Logitech MX Master 4 | Höffner | – nicht gefunden |
-| Logitech MX Master 4 | idealo | – nicht gefunden |
-| Logitech MX Master 4 | Kaufland | – nicht gefunden |
-| Logitech MX Master 4 | LG.de | – nicht gefunden |
-| Logitech MX Master 4 | MediaMarkt | ➕ neu hinzugefügt |
-| Logitech MX Master 4 | Mindfactory | – nicht gefunden |
-| Logitech MX Master 4 | moebel.de | – nicht gefunden |
-| Logitech MX Master 4 | notebooksbilliger.de | – nicht gefunden |
-| Logitech MX Master 4 | OBI | – nicht gefunden |
-| Logitech MX Master 4 | OTTO | – nicht gefunden |
-| Logitech MX Master 4 | rebuy | – nicht gefunden |
-| Logitech MX Master 4 | refurbed | – nicht gefunden |
-| Logitech MX Master 4 | Saturn | ✔ schon in targets.yaml |
-| Logitech MX Master 4 | tink | – nicht gefunden |
-| Logitech MX Master 4 | toom | – nicht gefunden |
-| Logitech MX Master 4 | XXXLutz | – nicht gefunden |
