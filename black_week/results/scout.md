@@ -1,6 +1,6 @@
 # Black Week – Shop-Suche
 
-Stand: 30.11.2026 16:47 Uhr (Europe/Berlin)
+Stand: 01.12.2026 23:52 Uhr (Europe/Berlin)
 
 ## Übersicht
 
@@ -70,7 +70,7 @@ Stand: 30.11.2026 16:47 Uhr (Europe/Berlin)
 | Eve Thermo 5. Gen. 3er | OTTO | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | rebuy | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | refurbed | – nicht gefunden |
-| Eve Thermo 5. Gen. 3er | Saturn | – nicht gefunden |
+| Eve Thermo 5. Gen. 3er | Saturn | ⛔ blockiert |
 | Eve Thermo 5. Gen. 3er | tink | ✔ schon in targets.yaml |
 | Eve Thermo 5. Gen. 3er | toom | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | XXXLutz | – nicht gefunden |
@@ -138,7 +138,7 @@ Stand: 30.11.2026 16:47 Uhr (Europe/Berlin)
 | HomePod 2. Gen. | OTTO | – nicht gefunden |
 | HomePod 2. Gen. | rebuy | – nicht gefunden |
 | HomePod 2. Gen. | refurbed | – nicht gefunden |
-| HomePod 2. Gen. | Saturn | – nicht gefunden |
+| HomePod 2. Gen. | Saturn | ⛔ blockiert |
 | HomePod 2. Gen. | tink | ✔ schon in targets.yaml |
 | HomePod 2. Gen. | toom | – nicht gefunden |
 | HomePod 2. Gen. | XXXLutz | – nicht gefunden |
@@ -172,7 +172,7 @@ Stand: 30.11.2026 16:47 Uhr (Europe/Berlin)
 | LG StanbyME 2 Max | OTTO | – nicht gefunden |
 | LG StanbyME 2 Max | rebuy | – nicht gefunden |
 | LG StanbyME 2 Max | refurbed | – nicht gefunden |
-| LG StanbyME 2 Max | Saturn | – nicht gefunden |
+| LG StanbyME 2 Max | Saturn | ⛔ blockiert |
 | LG StanbyME 2 Max | tink | – nicht gefunden |
 | LG StanbyME 2 Max | toom | – nicht gefunden |
 | LG StanbyME 2 Max | XXXLutz | – nicht gefunden |
@@ -308,7 +308,7 @@ Stand: 30.11.2026 16:47 Uhr (Europe/Berlin)
 | Venjakob Kalea | OTTO | – nicht gefunden |
 | Venjakob Kalea | rebuy | – nicht gefunden |
 | Venjakob Kalea | refurbed | – nicht gefunden |
-| Venjakob Kalea | Saturn | – nicht gefunden |
+| Venjakob Kalea | Saturn | ⛔ blockiert |
 | Venjakob Kalea | tink | – nicht gefunden |
 | Venjakob Kalea | toom | – nicht gefunden |
 | Venjakob Kalea | XXXLutz | – nicht gefunden |
