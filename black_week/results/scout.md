@@ -1,6 +1,6 @@
 # Black Week – Shop-Suche
 
-Stand: 01.12.2026 23:52 Uhr (Europe/Berlin)
+Stand: 03.12.2026 05:00 Uhr (Europe/Berlin)
 
 ## Übersicht
 
