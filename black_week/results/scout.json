@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:00:29Z",
+  "generated_at": "2026-12-04T05:22:51Z",
   "results": [
     {
       "product": "Apple Watch SE 3",
@@ -177,6 +177,54 @@
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "rebuy",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
       "shop": "Clevertronic",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
@@ -225,49 +273,379 @@
     },
     {
       "product": "Apple Watch SE 3",
-      "shop": "billiger.de",
+      "shop": "home24",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "billiger.de",
+      "shop": "home24",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "home24",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "HomePod 2. Gen.",
-      "shop": "billiger.de",
+      "shop": "home24",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
-      "shop": "billiger.de",
+      "shop": "home24",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Anker Solarbank 3 Pro",
-      "shop": "billiger.de",
+      "shop": "home24",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Venjakob Kalea",
-      "shop": "billiger.de",
+      "shop": "home24",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Logitech MX Master 3S",
-      "shop": "billiger.de",
+      "shop": "home24",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Logitech MX Master 4",
-      "shop": "billiger.de",
+      "shop": "home24",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "BAUHAUS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "asgoodasnew",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "HORNBACH",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "Cyberport",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "OBI",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "Kaufland",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "Kaufland",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
@@ -363,109 +741,373 @@
     },
     {
       "product": "Apple Watch SE 3",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "HomePod mini 2",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "HomePod 2. Gen.",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Anker Solarbank 3 Pro",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Venjakob Kalea",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Logitech MX Master 3S",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Logitech MX Master 4",
-      "shop": "Cyberport",
+      "shop": "computeruniverse",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Apple Watch SE 3",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "HomePod mini 2",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "HomePod 2. Gen.",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Anker Solarbank 3 Pro",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Venjakob Kalea",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Logitech MX Master 3S",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Logitech MX Master 4",
-      "shop": "Kaufland",
+      "shop": "XXXLutz",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "Höffner",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "billiger.de",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "EURONICS",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "idealo",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "Conrad",
+      "status": "not_found",
+      "note": "1 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "Conrad",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
@@ -514,600 +1156,6 @@
     {
       "product": "Logitech MX Master 4",
       "shop": "Check24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "computeruniverse",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "EURONICS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "Conrad",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "XXXLutz",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "Höffner",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "home24",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "idealo",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "HORNBACH",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "OBI",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "asgoodasnew",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "BAUHAUS",
-      "status": "not_found",
-      "note": "1 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "BAUHAUS",
       "status": "not_found",
       "note": "1 sitemap file(s) searched, 0 candidate(s)"
     },
@@ -1133,13 +1181,7 @@
       "product": "Apple Watch SE 3",
       "shop": "Globus Baumarkt",
       "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "toom",
-      "status": "not_found",
-      "note": "4 sitemap file(s) searched, 63 candidate(s)"
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
@@ -1190,6 +1232,12 @@
       "note": "bot wall / rate limit (HTTP 403), redirected to https://www.backmarket.de/testchallengepage?next=https%3A%2F%2Fwww.backmarket.de%2Fde-de%2Fp%2Fmagsafe-ladegerat-lightning-airpods-3-generation-2021%2F7ebfb614-3d81-4bc6-83f5-884e7ced9885"
     },
     {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "toom",
+      "status": "not_found",
+      "note": "4 sitemap file(s) searched, 63 candidate(s)"
+    },
+    {
       "product": "LG StanbyME 2 Max",
       "shop": "tink",
       "status": "not_found",
@@ -1200,18 +1248,6 @@
       "shop": "notebooksbilliger.de",
       "status": "not_found",
       "note": "3 sitemap file(s) searched, 80 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Globus Baumarkt",
-      "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "toom",
-      "status": "not_found",
-      "note": "4 sitemap file(s) searched, 63 candidate(s)"
     },
     {
       "product": "Apple Watch SE 3",
@@ -1220,6 +1256,18 @@
       "note": "9 sitemap file(s) searched, 500 candidate(s)"
     },
     {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "Globus Baumarkt",
+      "status": "not_found",
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "toom",
+      "status": "not_found",
+      "note": "4 sitemap file(s) searched, 63 candidate(s)"
+    },
+    {
       "product": "Anker Solarbank 3 Pro",
       "shop": "tink",
       "status": "not_found",
@@ -1248,18 +1296,6 @@
       "shop": "notebooksbilliger.de",
       "status": "not_found",
       "note": "3 sitemap file(s) searched, 80 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "toom",
-      "status": "not_found",
-      "note": "4 sitemap file(s) searched, 63 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "Globus Baumarkt",
-      "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
     },
     {
       "product": "Apple Watch SE 3",
@@ -1268,10 +1304,16 @@
       "note": "11 sitemap file(s) searched, 287 candidate(s)"
     },
     {
-      "product": "HomePod 2. Gen.",
-      "shop": "notebooksbilliger.de",
+      "product": "HomePod mini 2",
+      "shop": "Globus Baumarkt",
       "status": "not_found",
-      "note": "3 sitemap file(s) searched, 80 candidate(s)"
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "toom",
+      "status": "not_found",
+      "note": "4 sitemap file(s) searched, 63 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
@@ -1280,16 +1322,10 @@
       "note": "9 sitemap file(s) searched, 500 candidate(s)"
     },
     {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "rebuy",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
-    },
-    {
       "product": "HomePod 2. Gen.",
-      "shop": "Globus Baumarkt",
+      "shop": "notebooksbilliger.de",
       "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
+      "note": "3 sitemap file(s) searched, 80 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
@@ -1310,124 +1346,16 @@
       "note": "4 sitemap file(s) searched, 63 candidate(s)"
     },
     {
-      "product": "Apple Watch SE 3",
-      "shop": "LG.de",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "LG.de",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "LG.de",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
       "product": "HomePod 2. Gen.",
-      "shop": "LG.de",
+      "shop": "Globus Baumarkt",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "LG.de",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "LG.de",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "LG.de",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "LG.de",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 0 candidate(s)"
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
       "shop": "notebooksbilliger.de",
       "status": "not_found",
       "note": "3 sitemap file(s) searched, 80 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "OTTO",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "rebuy",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "MediaMarkt",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 147 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Saturn",
-      "status": "blocked",
-      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_syntek-hdr1000-5gen-led-3d-digitale-wanduhr-180880313.html?__cf_chl_rt_tk=6C8yhySRJNva2VcjBtXS36zsBJXl8OPQjbzPAaM1Vrw-1796270721-1.0.1.1-J20eR7mBewAmPLz0l5K4UuiNiNYJJb.bqiBS6kTo5Qg"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "Saturn",
-      "status": "blocked",
-      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_syntek-hdr1000-5gen-led-3d-digitale-wanduhr-180880313.html?__cf_chl_rt_tk=6C8yhySRJNva2VcjBtXS36zsBJXl8OPQjbzPAaM1Vrw-1796270721-1.0.1.1-J20eR7mBewAmPLz0l5K4UuiNiNYJJb.bqiBS6kTo5Qg"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "Saturn",
-      "status": "blocked",
-      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_syntek-hdr1000-5gen-led-3d-digitale-wanduhr-180880313.html?__cf_chl_rt_tk=6C8yhySRJNva2VcjBtXS36zsBJXl8OPQjbzPAaM1Vrw-1796270721-1.0.1.1-J20eR7mBewAmPLz0l5K4UuiNiNYJJb.bqiBS6kTo5Qg"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "Saturn",
-      "status": "blocked",
-      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_syntek-hdr1000-5gen-led-3d-digitale-wanduhr-180880313.html?__cf_chl_rt_tk=6C8yhySRJNva2VcjBtXS36zsBJXl8OPQjbzPAaM1Vrw-1796270721-1.0.1.1-J20eR7mBewAmPLz0l5K4UuiNiNYJJb.bqiBS6kTo5Qg"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Alternate",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 53 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "toom",
-      "status": "not_found",
-      "note": "4 sitemap file(s) searched, 63 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "Globus Baumarkt",
-      "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "Mindfactory",
-      "status": "not_found",
-      "note": "9 sitemap file(s) searched, 500 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
@@ -1436,82 +1364,118 @@
       "note": "11 sitemap file(s) searched, 287 candidate(s)"
     },
     {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "OTTO",
+      "product": "Apple Watch SE 3",
+      "shop": "LG.de",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
     },
     {
-      "product": "Apple Watch SE 3",
-      "shop": "hagebau",
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "LG.de",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "LG.de",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "LG.de",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Anker Solarbank 3 Pro",
-      "shop": "notebooksbilliger.de",
+      "shop": "LG.de",
       "status": "not_found",
-      "note": "3 sitemap file(s) searched, 80 candidate(s)"
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
     },
     {
       "product": "Venjakob Kalea",
-      "shop": "notebooksbilliger.de",
+      "shop": "LG.de",
       "status": "not_found",
-      "note": "3 sitemap file(s) searched, 80 candidate(s)"
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "LG.de",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "LG.de",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 0 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "OTTO",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "toom",
+      "status": "not_found",
+      "note": "4 sitemap file(s) searched, 63 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "Saturn",
+      "status": "blocked",
+      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_genius-19143-g5-3-tlg-2148089.html?__cf_chl_rt_tk=B6t4OZMMBgCm_drKJnCcnOwkdEqG9TQT_3ZKOvKvnU4-1796362081-1.0.1.1-IqmfLnwDyjv3euw5TOola_xkVOtjSyip1ys6rnjMUKA"
     },
     {
       "product": "HomePod 2. Gen.",
-      "shop": "rebuy",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
+      "shop": "Saturn",
+      "status": "blocked",
+      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_genius-19143-g5-3-tlg-2148089.html?__cf_chl_rt_tk=B6t4OZMMBgCm_drKJnCcnOwkdEqG9TQT_3ZKOvKvnU4-1796362081-1.0.1.1-IqmfLnwDyjv3euw5TOola_xkVOtjSyip1ys6rnjMUKA"
     },
     {
       "product": "LG StanbyME 2 Max",
-      "shop": "rebuy",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
+      "shop": "Saturn",
+      "status": "blocked",
+      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_genius-19143-g5-3-tlg-2148089.html?__cf_chl_rt_tk=B6t4OZMMBgCm_drKJnCcnOwkdEqG9TQT_3ZKOvKvnU4-1796362081-1.0.1.1-IqmfLnwDyjv3euw5TOola_xkVOtjSyip1ys6rnjMUKA"
     },
     {
-      "product": "HomePod 2. Gen.",
+      "product": "Venjakob Kalea",
+      "shop": "Saturn",
+      "status": "blocked",
+      "note": "bot wall / rate limit (HTTP 403), redirected to https://www.saturn.de/de/product/_genius-19143-g5-3-tlg-2148089.html?__cf_chl_rt_tk=B6t4OZMMBgCm_drKJnCcnOwkdEqG9TQT_3ZKOvKvnU4-1796362081-1.0.1.1-IqmfLnwDyjv3euw5TOola_xkVOtjSyip1ys6rnjMUKA"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "Globus Baumarkt",
+      "status": "not_found",
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "MediaMarkt",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 122 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
       "shop": "Alternate",
       "status": "not_found",
       "note": "20 sitemap file(s) searched, 53 candidate(s)"
     },
     {
-      "product": "HomePod 2. Gen.",
-      "shop": "MediaMarkt",
+      "product": "Apple Watch SE 3",
+      "shop": "hagebau",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 147 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "Globus Baumarkt",
-      "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
     },
     {
       "product": "HomePod mini 2",
-      "shop": "OTTO",
+      "shop": "Mindfactory",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
-    },
-    {
-      "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "hagebau",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "notebooksbilliger.de",
-      "status": "not_found",
-      "note": "3 sitemap file(s) searched, 80 candidate(s)"
-    },
-    {
-      "product": "Apple Watch SE 3",
-      "shop": "Galaxus",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
+      "note": "9 sitemap file(s) searched, 500 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
@@ -1520,94 +1484,70 @@
       "note": "20 sitemap file(s) searched, 33 candidate(s)"
     },
     {
-      "product": "HomePod 2. Gen.",
-      "shop": "Mindfactory",
-      "status": "not_found",
-      "note": "9 sitemap file(s) searched, 500 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "Alternate",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 53 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "Alternate",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 53 candidate(s)"
-    },
-    {
       "product": "Anker Solarbank 3 Pro",
-      "shop": "rebuy",
+      "shop": "notebooksbilliger.de",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
+      "note": "3 sitemap file(s) searched, 80 candidate(s)"
     },
     {
       "product": "Venjakob Kalea",
-      "shop": "rebuy",
+      "shop": "notebooksbilliger.de",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "rebuy",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "rebuy",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 62 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "MediaMarkt",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 147 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "MediaMarkt",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 147 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "Globus Baumarkt",
-      "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "Globus Baumarkt",
-      "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "OTTO",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
+      "note": "3 sitemap file(s) searched, 80 candidate(s)"
     },
     {
       "product": "Eve Thermo 5. Gen. 3er",
-      "shop": "Galaxus",
+      "shop": "OTTO",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
     },
     {
-      "product": "Logitech MX Master 4",
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "hagebau",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "Alternate",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 53 candidate(s)"
+    },
+    {
+      "product": "HomePod mini 2",
+      "shop": "refurbed",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 33 candidate(s)"
+    },
+    {
+      "product": "Apple Watch SE 3",
+      "shop": "Galaxus",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "Globus Baumarkt",
+      "status": "not_found",
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "MediaMarkt",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 122 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
       "shop": "notebooksbilliger.de",
       "status": "not_found",
       "note": "3 sitemap file(s) searched, 80 candidate(s)"
     },
     {
       "product": "HomePod mini 2",
-      "shop": "hagebau",
+      "shop": "OTTO",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
     },
     {
       "product": "HomePod mini 2",
@@ -1617,6 +1557,78 @@
     },
     {
       "product": "HomePod mini 2",
+      "shop": "hagebau",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
+    },
+    {
+      "product": "Eve Thermo 5. Gen. 3er",
+      "shop": "Galaxus",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "refurbed",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 33 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "Mindfactory",
+      "status": "not_found",
+      "note": "9 sitemap file(s) searched, 500 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "OTTO",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "notebooksbilliger.de",
+      "status": "not_found",
+      "note": "3 sitemap file(s) searched, 80 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "Alternate",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 53 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "Alternate",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 53 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "Globus Baumarkt",
+      "status": "not_found",
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "Globus Baumarkt",
+      "status": "not_found",
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "MediaMarkt",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 122 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "MediaMarkt",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 122 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
       "shop": "refurbed",
       "status": "not_found",
       "note": "20 sitemap file(s) searched, 33 candidate(s)"
@@ -1625,34 +1637,34 @@
       "product": "Logitech MX Master 4",
       "shop": "Globus Baumarkt",
       "status": "not_found",
-      "note": "5 sitemap file(s) searched, 105 candidate(s)"
-    },
-    {
-      "product": "HomePod mini 2",
-      "shop": "Galaxus",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
+      "note": "5 sitemap file(s) searched, 104 candidate(s)"
     },
     {
       "product": "HomePod 2. Gen.",
       "shop": "hagebau",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
       "shop": "OTTO",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
     },
     {
-      "product": "HomePod 2. Gen.",
+      "product": "HomePod mini 2",
+      "shop": "Galaxus",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
       "shop": "refurbed",
       "status": "not_found",
       "note": "20 sitemap file(s) searched, 33 candidate(s)"
     },
     {
-      "product": "LG StanbyME 2 Max",
+      "product": "Venjakob Kalea",
       "shop": "refurbed",
       "status": "not_found",
       "note": "20 sitemap file(s) searched, 33 candidate(s)"
@@ -1661,61 +1673,37 @@
       "product": "LG StanbyME 2 Max",
       "shop": "hagebau",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
+    },
+    {
+      "product": "HomePod 2. Gen.",
+      "shop": "Galaxus",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "OTTO",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
+    },
+    {
+      "product": "Venjakob Kalea",
+      "shop": "OTTO",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 3S",
+      "shop": "OTTO",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
       "shop": "Mindfactory",
       "status": "not_found",
       "note": "9 sitemap file(s) searched, 500 candidate(s)"
-    },
-    {
-      "product": "HomePod 2. Gen.",
-      "shop": "Galaxus",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "OTTO",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "OTTO",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "OTTO",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "refurbed",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 33 candidate(s)"
-    },
-    {
-      "product": "Venjakob Kalea",
-      "shop": "refurbed",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 33 candidate(s)"
-    },
-    {
-      "product": "Anker Solarbank 3 Pro",
-      "shop": "hagebau",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
-    },
-    {
-      "product": "LG StanbyME 2 Max",
-      "shop": "Galaxus",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
     },
     {
       "product": "HomePod 2. Gen.",
@@ -1724,52 +1712,70 @@
       "note": "11 sitemap file(s) searched, 287 candidate(s)"
     },
     {
+      "product": "Logitech MX Master 3S",
+      "shop": "refurbed",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 33 candidate(s)"
+    },
+    {
+      "product": "Anker Solarbank 3 Pro",
+      "shop": "hagebau",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
+    },
+    {
+      "product": "LG StanbyME 2 Max",
+      "shop": "Galaxus",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
+    },
+    {
       "product": "Venjakob Kalea",
       "shop": "hagebau",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
     },
     {
       "product": "Logitech MX Master 3S",
       "shop": "hagebau",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
     },
     {
       "product": "Logitech MX Master 4",
       "shop": "hagebau",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 139 candidate(s)"
+      "note": "20 sitemap file(s) searched, 137 candidate(s)"
     },
     {
       "product": "Logitech MX Master 4",
       "shop": "OTTO",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 176 candidate(s)"
+      "note": "20 sitemap file(s) searched, 174 candidate(s)"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "refurbed",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 33 candidate(s)"
     },
     {
       "product": "Anker Solarbank 3 Pro",
       "shop": "Galaxus",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
     },
     {
       "product": "Venjakob Kalea",
       "shop": "Galaxus",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
     },
     {
       "product": "Logitech MX Master 3S",
       "shop": "Galaxus",
       "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 3S",
-      "shop": "refurbed",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 33 candidate(s)"
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
     },
     {
       "product": "Anker Solarbank 3 Pro",
@@ -1782,18 +1788,6 @@
       "shop": "Mindfactory",
       "status": "not_found",
       "note": "9 sitemap file(s) searched, 500 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "Galaxus",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 332 candidate(s)"
-    },
-    {
-      "product": "Logitech MX Master 4",
-      "shop": "refurbed",
-      "status": "not_found",
-      "note": "20 sitemap file(s) searched, 33 candidate(s)"
     },
     {
       "product": "LG StanbyME 2 Max",
@@ -1824,6 +1818,12 @@
       "shop": "expert",
       "status": "blocked",
       "note": "disallowed by robots.txt"
+    },
+    {
+      "product": "Logitech MX Master 4",
+      "shop": "Galaxus",
+      "status": "not_found",
+      "note": "20 sitemap file(s) searched, 377 candidate(s)"
     },
     {
       "product": "Logitech MX Master 3S",
