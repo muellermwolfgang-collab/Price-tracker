@@ -1,6 +1,6 @@
 # Black Week – Preise
 
-Stand: 06.12.2026 16:43 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
+Stand: 07.12.2026 00:18 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 
 | Produkt | Shop | Status | Preis | Versand | Quelle | URL |
 |---|---|---|---|---|---|---|
