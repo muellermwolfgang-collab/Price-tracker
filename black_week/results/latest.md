@@ -1,6 +1,6 @@
 # Black Week – Preise
 
-Stand: 07.12.2026 20:43 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
+Stand: 08.12.2026 06:40 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 
 | Produkt | Shop | Status | Preis | Versand | Quelle | URL |
 |---|---|---|---|---|---|---|
@@ -20,8 +20,8 @@ Stand: 07.12.2026 20:43 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 | Anker Solarbank 3 Pro 2.000 W | toom | ok | 1.284,87 € | – | meta | [Link](https://toom.de/p/solarmodul-set-4-x-500-w-mit-solarbank-3-e2700-pro-und-smart-meter/10520584) |
 | Venjakob Kalea | moebel.de | blocked | – | – | – | [Link](https://www.moebel.de/essen/stuehle-und-hocker/esszimmerstuehle?data-sheet=319a273bc99747a4c99dedbe86b9acfc) |
 | HomePod 2. Gen. | tink | ok | 398,95 € | 0,00 € | jsonld | [Link](https://www.tink.de/p/apple-homepod-2nd-generation) |
-| Logitech MX Master 3S | Saturn | ok | 90,57 € | 0,00 € | jsonld | [Link](https://www.saturn.de/de/product/_logitech-b2b-mx-master-3s-for-business-grafit-2982350.html) |
-| Logitech MX Master 3S | MediaMarkt | ok | 90,57 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_logitech-910-006582-mx-master-3s-for-business-graphite-maus-einfarbig-grau-145974316.html) |
+| Logitech MX Master 3S | Saturn | ok | 90,43 € | 0,00 € | jsonld | [Link](https://www.saturn.de/de/product/_logitech-b2b-mx-master-3s-for-business-grafit-2982350.html) |
+| Logitech MX Master 3S | MediaMarkt | ok | 90,43 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_logitech-910-006582-mx-master-3s-for-business-graphite-maus-einfarbig-grau-145974316.html) |
 | Apple Watch SE 3 | Saturn | no_price | – | – | – | [Link](https://www.saturn.de/de/product/_apple-watch-se-3nd-generation-smartwatch-aluminium-fluor-elastomer-ml-schwarz-169925648.html) |
 | Apple Watch SE 3 | MediaMarkt | ok | 376,80 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-smartwatch-watch-se-3-beige-44-mm-o-44-mm-smartwatches-aluminium-fluor-elastomer-sm-keine-angabe-169925617.html) |
 | HomePod mini 2 | MediaMarkt | ok | 169,00 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
@@ -37,7 +37,7 @@ Stand: 07.12.2026 20:43 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 
 ## URL-Pflege
 
-- Keine passende URL gefunden: Apple Watch SE 3 / rebuy (no offers matching 'SE 3' on page; no replacement found (20 sitemap file(s) searched, 0 candidate(s)))
-- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 150 candidate(s)))
+- Keine passende URL gefunden: Apple Watch SE 3 / rebuy (no offers matching 'SE 3' on page; no replacement found (20 sitemap file(s) searched, 1 candidate(s)))
+- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 148 candidate(s)))
 
 Status: ok = Preis gefunden · no_price = Seite geladen, kein Preis · blocked = Bot-Schutz/Rate-Limit · robots = durch robots.txt verboten · timeout = Zeitüberschreitung · error = sonstiger Fehler
