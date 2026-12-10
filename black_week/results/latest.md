@@ -1,6 +1,6 @@
 # Black Week – Preise
 
-Stand: 09.12.2026 22:09 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
+Stand: 10.12.2026 07:49 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 
 | Produkt | Shop | Status | Preis | Versand | Quelle | URL |
 |---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Stand: 09.12.2026 22:09 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 
 ## URL-Pflege
 
-- Keine passende URL gefunden: Apple Watch SE 3 / rebuy (no offers matching 'SE 3' on page; no replacement found (20 sitemap file(s) searched, 1 candidate(s)))
-- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 153 candidate(s)))
+- Keine passende URL gefunden: Apple Watch SE 3 / rebuy (no offers matching 'SE 3' on page; no replacement found (20 sitemap file(s) searched, 0 candidate(s)))
+- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 148 candidate(s)))
 
 Status: ok = Preis gefunden · no_price = Seite geladen, kein Preis · blocked = Bot-Schutz/Rate-Limit · robots = durch robots.txt verboten · timeout = Zeitüberschreitung · error = sonstiger Fehler
