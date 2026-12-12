@@ -1,14 +1,14 @@
 # Black Week – Preise
 
-Stand: 12.12.2026 00:37 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
+Stand: 12.12.2026 09:44 Uhr (Europe/Berlin) · ok: 20, no_price: 1, blocked: 9
 
 | Produkt | Shop | Status | Preis | Versand | Quelle | URL |
 |---|---|---|---|---|---|---|
 | Apple Watch SE 3 | Back Market | ok | ab 217,00 €<br>8 Angebote | – | listing | [Link](https://www.backmarket.de/de-de/c/apple-watch/apple-watch-se-3-review) |
 | Apple Watch SE 3 40 mm Cellular | Back Market | blocked | – | – | – | [Link](https://www.backmarket.de/de-de/p/apple-watch-2025-gps-cellular-40-mm-aluminium-polarstern-sportarmband-wei/79f98011-e24f-49a7-b174-9128e5d2e8d7) |
 | Apple Watch SE 3 | Clevertronic | blocked | – | – | – | [Link](https://www.clevertronic.de/kaufen/smartwatch-kaufen/apple/se-3) |
-| Apple Watch SE 3 | rebuy | no_price | – | – | – | [Link](https://www.rebuy.de/kaufen/apple-apple-watch) |
-| Apple Watch SE 3 40 mm | refurbed | ok | 240,99 € | 0,00 € | jsonld | [Link](https://www.refurbed.de/p/apple-watch-se-3-40mm-2025/) |
+| Apple Watch SE 3 | rebuy | blocked | – | – | – | [Link](https://www.rebuy.de/kaufen/apple-apple-watch) |
+| Apple Watch SE 3 40 mm | refurbed | ok | 228,90 € | 0,00 € | jsonld | [Link](https://www.refurbed.de/p/apple-watch-se-3-40mm-2025/) |
 | Eve Thermo 5. Gen. 3er | tink | ok | 169,95 € | 0,00 € | jsonld | [Link](https://www.tink.de/p/eve-thermo-matter-5-gen-heizkoerperthermostat-3er-set-n) |
 | Eve Thermo 5. Gen. 3er | Geizhals | ok | 169,95 € | – | meta | [Link](https://geizhals.de/eve-thermo-2025-5-generation-matter-heizkoerperthermostat-10ecd1751-3x-a3722719.html) |
 | HomePod mini 2 | tink | ok | 168,95 € | 0,00 € | jsonld | [Link](https://www.tink.de/p/apple-homepod-mini-2-gen) |
@@ -37,7 +37,6 @@ Stand: 12.12.2026 00:37 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 
 ## URL-Pflege
 
-- Keine passende URL gefunden: Apple Watch SE 3 / rebuy (no offers matching 'SE 3' on page; no replacement found (20 sitemap file(s) searched, 0 candidate(s)))
 - Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 148 candidate(s)))
 
 Status: ok = Preis gefunden · no_price = Seite geladen, kein Preis · blocked = Bot-Schutz/Rate-Limit · robots = durch robots.txt verboten · timeout = Zeitüberschreitung · error = sonstiger Fehler
