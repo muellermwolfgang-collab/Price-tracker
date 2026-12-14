@@ -1,6 +1,6 @@
 # Black Week – Shop-Suche
 
-Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
+Stand: 14.12.2026 22:13 Uhr (Europe/Berlin)
 
 ## Übersicht
 
@@ -69,7 +69,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | Eve Thermo 5. Gen. 3er | OBI | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | OTTO | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | rebuy | – nicht gefunden |
-| Eve Thermo 5. Gen. 3er | refurbed | ⛔ blockiert |
+| Eve Thermo 5. Gen. 3er | refurbed | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | Saturn | ⛔ blockiert |
 | Eve Thermo 5. Gen. 3er | tink | ✔ schon in targets.yaml |
 | Eve Thermo 5. Gen. 3er | toom | – nicht gefunden |
@@ -103,7 +103,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | HomePod mini 2 | OBI | – nicht gefunden |
 | HomePod mini 2 | OTTO | – nicht gefunden |
 | HomePod mini 2 | rebuy | – nicht gefunden |
-| HomePod mini 2 | refurbed | ⛔ blockiert |
+| HomePod mini 2 | refurbed | – nicht gefunden |
 | HomePod mini 2 | Saturn | ✔ schon in targets.yaml |
 | HomePod mini 2 | tink | ✔ schon in targets.yaml |
 | HomePod mini 2 | toom | – nicht gefunden |
@@ -137,7 +137,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | HomePod 2. Gen. | OBI | – nicht gefunden |
 | HomePod 2. Gen. | OTTO | – nicht gefunden |
 | HomePod 2. Gen. | rebuy | – nicht gefunden |
-| HomePod 2. Gen. | refurbed | ⛔ blockiert |
+| HomePod 2. Gen. | refurbed | – nicht gefunden |
 | HomePod 2. Gen. | Saturn | ⛔ blockiert |
 | HomePod 2. Gen. | tink | ✔ schon in targets.yaml |
 | HomePod 2. Gen. | toom | – nicht gefunden |
@@ -171,7 +171,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | LG StanbyME 2 Max | OBI | – nicht gefunden |
 | LG StanbyME 2 Max | OTTO | – nicht gefunden |
 | LG StanbyME 2 Max | rebuy | – nicht gefunden |
-| LG StanbyME 2 Max | refurbed | ⛔ blockiert |
+| LG StanbyME 2 Max | refurbed | – nicht gefunden |
 | LG StanbyME 2 Max | Saturn | ⛔ blockiert |
 | LG StanbyME 2 Max | tink | – nicht gefunden |
 | LG StanbyME 2 Max | toom | – nicht gefunden |
@@ -205,7 +205,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | Anker Solarbank 3 Pro | OBI | – nicht gefunden |
 | Anker Solarbank 3 Pro | OTTO | – nicht gefunden |
 | Anker Solarbank 3 Pro | rebuy | – nicht gefunden |
-| Anker Solarbank 3 Pro | refurbed | ⛔ blockiert |
+| Anker Solarbank 3 Pro | refurbed | – nicht gefunden |
 | Anker Solarbank 3 Pro | Saturn | ✔ schon in targets.yaml |
 | Anker Solarbank 3 Pro | tink | – nicht gefunden |
 | Anker Solarbank 3 Pro | toom | ✔ schon in targets.yaml |
@@ -239,7 +239,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | Logitech MX Master 3S | OBI | – nicht gefunden |
 | Logitech MX Master 3S | OTTO | – nicht gefunden |
 | Logitech MX Master 3S | rebuy | – nicht gefunden |
-| Logitech MX Master 3S | refurbed | ⛔ blockiert |
+| Logitech MX Master 3S | refurbed | – nicht gefunden |
 | Logitech MX Master 3S | Saturn | ✔ schon in targets.yaml |
 | Logitech MX Master 3S | tink | – nicht gefunden |
 | Logitech MX Master 3S | toom | – nicht gefunden |
@@ -273,7 +273,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | Logitech MX Master 4 | OBI | – nicht gefunden |
 | Logitech MX Master 4 | OTTO | – nicht gefunden |
 | Logitech MX Master 4 | rebuy | – nicht gefunden |
-| Logitech MX Master 4 | refurbed | ⛔ blockiert |
+| Logitech MX Master 4 | refurbed | – nicht gefunden |
 | Logitech MX Master 4 | Saturn | ✔ schon in targets.yaml |
 | Logitech MX Master 4 | tink | – nicht gefunden |
 | Logitech MX Master 4 | toom | – nicht gefunden |
@@ -307,7 +307,7 @@ Stand: 13.12.2026 20:16 Uhr (Europe/Berlin)
 | Venjakob Kalea | OBI | – nicht gefunden |
 | Venjakob Kalea | OTTO | – nicht gefunden |
 | Venjakob Kalea | rebuy | – nicht gefunden |
-| Venjakob Kalea | refurbed | ⛔ blockiert |
+| Venjakob Kalea | refurbed | – nicht gefunden |
 | Venjakob Kalea | Saturn | ⛔ blockiert |
 | Venjakob Kalea | tink | – nicht gefunden |
 | Venjakob Kalea | toom | – nicht gefunden |
