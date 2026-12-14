@@ -1,6 +1,6 @@
 # Black Week – Preise
 
-Stand: 13.12.2026 22:44 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
+Stand: 14.12.2026 08:02 Uhr (Europe/Berlin) · ok: 19, no_price: 3, blocked: 8
 
 | Produkt | Shop | Status | Preis | Versand | Quelle | URL |
 |---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Stand: 13.12.2026 22:44 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 | Apple Watch SE 3 40 mm Cellular | Back Market | blocked | – | – | – | [Link](https://www.backmarket.de/de-de/p/apple-watch-2025-gps-cellular-40-mm-aluminium-polarstern-sportarmband-wei/79f98011-e24f-49a7-b174-9128e5d2e8d7) |
 | Apple Watch SE 3 | Clevertronic | blocked | – | – | – | [Link](https://www.clevertronic.de/kaufen/smartwatch-kaufen/apple/se-3) |
 | Apple Watch SE 3 | rebuy | no_price | – | – | – | [Link](https://www.rebuy.de/kaufen/apple-apple-watch) |
-| Apple Watch SE 3 40 mm | refurbed | ok | 227,99 € | 0,00 € | jsonld | [Link](https://www.refurbed.de/p/apple-watch-se-3-40mm-2025/) |
+| Apple Watch SE 3 40 mm | refurbed | ok | 222,00 € | 0,00 € | jsonld | [Link](https://www.refurbed.de/p/apple-watch-se-3-40mm-2025/) |
 | Eve Thermo 5. Gen. 3er | tink | ok | 169,95 € | 0,00 € | jsonld | [Link](https://www.tink.de/p/eve-thermo-matter-5-gen-heizkoerperthermostat-3er-set-n) |
 | Eve Thermo 5. Gen. 3er | Geizhals | ok | 169,95 € | – | meta | [Link](https://geizhals.de/eve-thermo-2025-5-generation-matter-heizkoerperthermostat-10ecd1751-3x-a3722719.html) |
 | HomePod mini 2 | tink | ok | 168,95 € | 0,00 € | jsonld | [Link](https://www.tink.de/p/apple-homepod-mini-2-gen) |
@@ -23,7 +23,7 @@ Stand: 13.12.2026 22:44 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 | Logitech MX Master 3S | Saturn | ok | 81,95 € | 0,00 € | jsonld | [Link](https://www.saturn.de/de/product/_logitech-b2b-mx-master-3s-for-business-grafit-2982350.html) |
 | Logitech MX Master 3S | MediaMarkt | ok | 81,95 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_logitech-910-006582-mx-master-3s-for-business-graphite-maus-einfarbig-grau-145974316.html) |
 | Apple Watch SE 3 | Saturn | no_price | – | – | – | [Link](https://www.saturn.de/de/product/_apple-watch-se-3nd-generation-smartwatch-aluminium-fluor-elastomer-ml-schwarz-169925648.html) |
-| Apple Watch SE 3 | MediaMarkt | ok | 375,90 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-smartwatch-watch-se-3-beige-44-mm-o-44-mm-smartwatches-aluminium-fluor-elastomer-sm-keine-angabe-169925617.html) |
+| Apple Watch SE 3 | MediaMarkt | no_price | – | – | – | [Link](https://www.mediamarkt.de/de/product/_apple-smartwatch-watch-se-3-beige-44-mm-o-44-mm-smartwatches-aluminium-fluor-elastomer-sm-keine-angabe-169925617.html) |
 | HomePod mini 2 | MediaMarkt | ok | 169,00 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
 | HomePod mini 2 | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
 | Anker Solarbank 3 Pro | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_anker-solix-solarbank-3-pro-mit-900w-pv-balkonkraftwerk-162854333.html) |
@@ -38,6 +38,7 @@ Stand: 13.12.2026 22:44 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 ## URL-Pflege
 
 - Keine passende URL gefunden: Apple Watch SE 3 / rebuy (no offers matching 'SE 3' on page; no replacement found (20 sitemap file(s) searched, 0 candidate(s)))
-- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 169 candidate(s)))
+- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 161 candidate(s)))
+- Keine passende URL gefunden: Apple Watch SE 3 / MediaMarkt (no price on page; no replacement found (20 sitemap file(s) searched, 137 candidate(s)))
 
 Status: ok = Preis gefunden · no_price = Seite geladen, kein Preis · blocked = Bot-Schutz/Rate-Limit · robots = durch robots.txt verboten · timeout = Zeitüberschreitung · error = sonstiger Fehler
