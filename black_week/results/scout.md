@@ -1,6 +1,6 @@
 # Black Week – Shop-Suche
 
-Stand: 14.12.2026 22:13 Uhr (Europe/Berlin)
+Stand: 16.12.2026 01:33 Uhr (Europe/Berlin)
 
 ## Übersicht
 
@@ -70,7 +70,7 @@ Stand: 14.12.2026 22:13 Uhr (Europe/Berlin)
 | Eve Thermo 5. Gen. 3er | OTTO | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | rebuy | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | refurbed | – nicht gefunden |
-| Eve Thermo 5. Gen. 3er | Saturn | ⛔ blockiert |
+| Eve Thermo 5. Gen. 3er | Saturn | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | tink | ✔ schon in targets.yaml |
 | Eve Thermo 5. Gen. 3er | toom | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | XXXLutz | – nicht gefunden |
