@@ -1,6 +1,6 @@
 # Black Week – Shop-Suche
 
-Stand: 16.12.2026 16:35 Uhr (Europe/Berlin)
+Stand: 17.12.2026 12:04 Uhr (Europe/Berlin)
 
 ## Übersicht
 
@@ -138,7 +138,7 @@ Stand: 16.12.2026 16:35 Uhr (Europe/Berlin)
 | HomePod 2. Gen. | OTTO | – nicht gefunden |
 | HomePod 2. Gen. | rebuy | – nicht gefunden |
 | HomePod 2. Gen. | refurbed | – nicht gefunden |
-| HomePod 2. Gen. | Saturn | ⛔ blockiert |
+| HomePod 2. Gen. | Saturn | – nicht gefunden |
 | HomePod 2. Gen. | tink | ✔ schon in targets.yaml |
 | HomePod 2. Gen. | toom | – nicht gefunden |
 | HomePod 2. Gen. | XXXLutz | – nicht gefunden |
