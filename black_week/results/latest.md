@@ -1,6 +1,6 @@
 # Black Week – Preise
 
-Stand: 18.12.2026 13:53 Uhr (Europe/Berlin) · ok: 19, no_price: 1, blocked: 9, error: 1
+Stand: 18.12.2026 22:08 Uhr (Europe/Berlin) · ok: 12, blocked: 17, error: 1
 
 | Produkt | Shop | Status | Preis | Versand | Quelle | URL |
 |---|---|---|---|---|---|---|
@@ -16,15 +16,15 @@ Stand: 18.12.2026 13:53 Uhr (Europe/Berlin) · ok: 19, no_price: 1, blocked: 9, 
 | HomePod 2. Gen. | Check24 | ok | ab 444,39 € | – | jsonld | [Link](https://preisvergleich.check24.de/ul/sprachassistenten/CAWGCSSWH2K4Q-apple-mqj73da-homepod-2-generation-smart-speaker-midnight.html) |
 | LG StanbyME 2 Max | LG.de | blocked | – | – | – | [Link](https://www.lg.com/de/lifestyle-tvs/stanbyme/32lx6bpga/) |
 | LG StanbyME 2 Max | Geizhals | blocked | – | – | – | [Link](https://geizhals.de/lg-stanbyme-2-max-32lx6bpga-a3927423.html) |
-| Anker Solarbank 3 Pro 910 W | MediaMarkt | ok | 1.132,00 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_anker-solix-solarbank-3-pro-mit-900w-pv-balkonkraftwerk-162854333.html) |
-| Anker Solarbank 3 Pro 2.000 W | toom | ok | 1.284,87 € | – | meta | [Link](https://toom.de/p/solarmodul-set-4-x-500-w-mit-solarbank-3-e2700-pro-und-smart-meter/10520584) |
+| Anker Solarbank 3 Pro 910 W | MediaMarkt | blocked | – | – | – | [Link](https://www.mediamarkt.de/de/product/_anker-solix-solarbank-3-pro-mit-900w-pv-balkonkraftwerk-162854333.html) |
+| Anker Solarbank 3 Pro 2.000 W | toom | blocked | – | – | – | [Link](https://toom.de/p/solarmodul-set-4-x-500-w-mit-solarbank-3-e2700-pro-und-smart-meter/10520584) |
 | Venjakob Kalea | moebel.de | blocked | – | – | – | [Link](https://www.moebel.de/essen/stuehle-und-hocker/esszimmerstuehle?data-sheet=319a273bc99747a4c99dedbe86b9acfc) |
 | HomePod 2. Gen. | tink | ok | 398,95 € | 0,00 € | jsonld | [Link](https://www.tink.de/p/apple-homepod-2nd-generation) |
-| Logitech MX Master 3S | Saturn | ok | 90,29 € | 0,00 € | jsonld | [Link](https://www.saturn.de/de/product/_logitech-b2b-mx-master-3s-for-business-grafit-2982350.html) |
-| Logitech MX Master 3S | MediaMarkt | ok | 90,29 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_logitech-910-006582-mx-master-3s-for-business-graphite-maus-einfarbig-grau-145974316.html) |
-| Apple Watch SE 3 | Saturn | no_price | – | – | – | [Link](https://www.saturn.de/de/product/_apple-watch-se-3nd-generation-smartwatch-aluminium-fluor-elastomer-ml-schwarz-169925648.html) |
-| Apple Watch SE 3 | MediaMarkt | ok | 375,20 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-smartwatch-watch-se-3-beige-44-mm-o-44-mm-smartwatches-aluminium-fluor-elastomer-sm-keine-angabe-169925617.html) |
-| HomePod mini 2 | MediaMarkt | ok | 169,00 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
+| Logitech MX Master 3S | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_logitech-b2b-mx-master-3s-for-business-grafit-2982350.html) |
+| Logitech MX Master 3S | MediaMarkt | blocked | – | – | – | [Link](https://www.mediamarkt.de/de/product/_logitech-910-006582-mx-master-3s-for-business-graphite-maus-einfarbig-grau-145974316.html) |
+| Apple Watch SE 3 | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_apple-watch-se-3nd-generation-smartwatch-aluminium-fluor-elastomer-ml-schwarz-169925648.html) |
+| Apple Watch SE 3 | MediaMarkt | blocked | – | – | – | [Link](https://www.mediamarkt.de/de/product/_apple-smartwatch-watch-se-3-beige-44-mm-o-44-mm-smartwatches-aluminium-fluor-elastomer-sm-keine-angabe-169925617.html) |
+| HomePod mini 2 | MediaMarkt | blocked | – | – | – | [Link](https://www.mediamarkt.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
 | HomePod mini 2 | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
 | Anker Solarbank 3 Pro | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_anker-solix-solarbank-3-pro-mit-900w-pv-balkonkraftwerk-162854333.html) |
 | Logitech MX Master 4 | Alternate | ok | 102,90 € | 7,99 € | jsonld | [Link](https://www.alternate.de/Logitech/MX-Master-4-Maus/html/product/100162079) |
@@ -33,10 +33,6 @@ Stand: 18.12.2026 13:53 Uhr (Europe/Berlin) · ok: 19, no_price: 1, blocked: 9, 
 | Apple Watch SE 3 | Alternate | ok | 341,00 € | 7,99 € | jsonld | [Link](https://www.alternate.de/Apple/Watch-SE-3-Smartwatch/html/product/100222171) |
 | HomePod mini 2 | Alternate | ok | 169,00 € | 7,99 € | jsonld | [Link](https://www.alternate.de/Apple/HomePod-Mini-2-Lautsprecher/html/product/100227742) |
 | Anker Solarbank 3 Pro | Alternate | ok | 795,00 € | 27,98 € | jsonld | [Link](https://www.alternate.de/Anker/SOLIX-Solarbank-3-E2700-Pro-0-MWST-Powerstation/html/product/100216949) |
-| Logitech MX Master 4 | MediaMarkt | ok | 99,99 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_logitech-mx-master-4-graphite-maus-graphite-162759389.html) |
-
-## URL-Pflege
-
-- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 158 candidate(s)))
+| Logitech MX Master 4 | MediaMarkt | blocked | – | – | – | [Link](https://www.mediamarkt.de/de/product/_logitech-mx-master-4-graphite-maus-graphite-162759389.html) |
 
 Status: ok = Preis gefunden · no_price = Seite geladen, kein Preis · blocked = Bot-Schutz/Rate-Limit · robots = durch robots.txt verboten · timeout = Zeitüberschreitung · error = sonstiger Fehler
