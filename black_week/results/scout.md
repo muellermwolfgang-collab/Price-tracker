@@ -1,6 +1,6 @@
 # Black Week – Shop-Suche
 
-Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
+Stand: 22.12.2026 12:49 Uhr (Europe/Berlin)
 
 ## Übersicht
 
@@ -72,7 +72,7 @@ Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
 | Eve Thermo 5. Gen. 3er | refurbed | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | Saturn | – nicht gefunden |
 | Eve Thermo 5. Gen. 3er | tink | ✔ schon in targets.yaml |
-| Eve Thermo 5. Gen. 3er | toom | – nicht gefunden |
+| Eve Thermo 5. Gen. 3er | toom | ⛔ blockiert |
 | Eve Thermo 5. Gen. 3er | XXXLutz | – nicht gefunden |
 | HomePod mini 2 | Alternate | ✔ schon in targets.yaml |
 | HomePod mini 2 | asgoodasnew | – nicht gefunden |
@@ -106,7 +106,7 @@ Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
 | HomePod mini 2 | refurbed | – nicht gefunden |
 | HomePod mini 2 | Saturn | ✔ schon in targets.yaml |
 | HomePod mini 2 | tink | ✔ schon in targets.yaml |
-| HomePod mini 2 | toom | – nicht gefunden |
+| HomePod mini 2 | toom | ⛔ blockiert |
 | HomePod mini 2 | XXXLutz | – nicht gefunden |
 | HomePod 2. Gen. | Alternate | – nicht gefunden |
 | HomePod 2. Gen. | asgoodasnew | – nicht gefunden |
@@ -138,9 +138,9 @@ Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
 | HomePod 2. Gen. | OTTO | – nicht gefunden |
 | HomePod 2. Gen. | rebuy | – nicht gefunden |
 | HomePod 2. Gen. | refurbed | – nicht gefunden |
-| HomePod 2. Gen. | Saturn | – nicht gefunden |
+| HomePod 2. Gen. | Saturn | ⛔ blockiert |
 | HomePod 2. Gen. | tink | ✔ schon in targets.yaml |
-| HomePod 2. Gen. | toom | – nicht gefunden |
+| HomePod 2. Gen. | toom | ⛔ blockiert |
 | HomePod 2. Gen. | XXXLutz | – nicht gefunden |
 | LG StanbyME 2 Max | Alternate | – nicht gefunden |
 | LG StanbyME 2 Max | asgoodasnew | – nicht gefunden |
@@ -172,9 +172,9 @@ Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
 | LG StanbyME 2 Max | OTTO | – nicht gefunden |
 | LG StanbyME 2 Max | rebuy | – nicht gefunden |
 | LG StanbyME 2 Max | refurbed | – nicht gefunden |
-| LG StanbyME 2 Max | Saturn | – nicht gefunden |
+| LG StanbyME 2 Max | Saturn | ⛔ blockiert |
 | LG StanbyME 2 Max | tink | – nicht gefunden |
-| LG StanbyME 2 Max | toom | – nicht gefunden |
+| LG StanbyME 2 Max | toom | ⛔ blockiert |
 | LG StanbyME 2 Max | XXXLutz | – nicht gefunden |
 | Anker Solarbank 3 Pro | Alternate | ✔ schon in targets.yaml |
 | Anker Solarbank 3 Pro | asgoodasnew | – nicht gefunden |
@@ -242,7 +242,7 @@ Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
 | Logitech MX Master 3S | refurbed | – nicht gefunden |
 | Logitech MX Master 3S | Saturn | ✔ schon in targets.yaml |
 | Logitech MX Master 3S | tink | – nicht gefunden |
-| Logitech MX Master 3S | toom | – nicht gefunden |
+| Logitech MX Master 3S | toom | ⛔ blockiert |
 | Logitech MX Master 3S | XXXLutz | – nicht gefunden |
 | Logitech MX Master 4 | Alternate | ✔ schon in targets.yaml |
 | Logitech MX Master 4 | asgoodasnew | – nicht gefunden |
@@ -276,7 +276,7 @@ Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
 | Logitech MX Master 4 | refurbed | – nicht gefunden |
 | Logitech MX Master 4 | Saturn | ✔ schon in targets.yaml |
 | Logitech MX Master 4 | tink | – nicht gefunden |
-| Logitech MX Master 4 | toom | – nicht gefunden |
+| Logitech MX Master 4 | toom | ⛔ blockiert |
 | Logitech MX Master 4 | XXXLutz | – nicht gefunden |
 | Venjakob Kalea | Alternate | – nicht gefunden |
 | Venjakob Kalea | asgoodasnew | – nicht gefunden |
@@ -308,7 +308,7 @@ Stand: 21.12.2026 13:00 Uhr (Europe/Berlin)
 | Venjakob Kalea | OTTO | – nicht gefunden |
 | Venjakob Kalea | rebuy | – nicht gefunden |
 | Venjakob Kalea | refurbed | – nicht gefunden |
-| Venjakob Kalea | Saturn | – nicht gefunden |
+| Venjakob Kalea | Saturn | ⛔ blockiert |
 | Venjakob Kalea | tink | – nicht gefunden |
-| Venjakob Kalea | toom | – nicht gefunden |
+| Venjakob Kalea | toom | ⛔ blockiert |
 | Venjakob Kalea | XXXLutz | – nicht gefunden |
