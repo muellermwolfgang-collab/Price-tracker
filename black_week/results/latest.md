@@ -1,6 +1,6 @@
 # Black Week – Preise
 
-Stand: 23.12.2026 22:55 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
+Stand: 24.12.2026 14:58 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 
 | Produkt | Shop | Status | Preis | Versand | Quelle | URL |
 |---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Stand: 23.12.2026 22:55 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 | Logitech MX Master 3S | Saturn | ok | 90,14 € | 0,00 € | jsonld | [Link](https://www.saturn.de/de/product/_logitech-b2b-mx-master-3s-for-business-grafit-2982350.html) |
 | Logitech MX Master 3S | MediaMarkt | ok | 90,14 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_logitech-910-006582-mx-master-3s-for-business-graphite-maus-einfarbig-grau-145974316.html) |
 | Apple Watch SE 3 | Saturn | no_price | – | – | – | [Link](https://www.saturn.de/de/product/_apple-watch-se-3nd-generation-smartwatch-aluminium-fluor-elastomer-ml-schwarz-169925648.html) |
-| Apple Watch SE 3 | MediaMarkt | ok | 378,80 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-smartwatch-watch-se-3-beige-44-mm-o-44-mm-smartwatches-aluminium-fluor-elastomer-sm-keine-angabe-169925617.html) |
+| Apple Watch SE 3 | MediaMarkt | ok | 378,20 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-smartwatch-watch-se-3-beige-44-mm-o-44-mm-smartwatches-aluminium-fluor-elastomer-sm-keine-angabe-169925617.html) |
 | HomePod mini 2 | MediaMarkt | ok | 169,00 € | 0,00 € | jsonld | [Link](https://www.mediamarkt.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
 | HomePod mini 2 | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_apple-mgkr4zda-homepod-mini-2-lautsprecher-pink-188598845.html) |
 | Anker Solarbank 3 Pro | Saturn | blocked | – | – | – | [Link](https://www.saturn.de/de/product/_anker-solix-solarbank-3-pro-mit-900w-pv-balkonkraftwerk-162854333.html) |
@@ -38,6 +38,6 @@ Stand: 23.12.2026 22:55 Uhr (Europe/Berlin) · ok: 20, no_price: 2, blocked: 8
 ## URL-Pflege
 
 - Keine passende URL gefunden: Apple Watch SE 3 / rebuy (no offers matching 'SE 3' on page; no replacement found (20 sitemap file(s) searched, 0 candidate(s)))
-- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 144 candidate(s)))
+- Keine passende URL gefunden: Apple Watch SE 3 / Saturn (no price on page; no replacement found (20 sitemap file(s) searched, 153 candidate(s)))
 
 Status: ok = Preis gefunden · no_price = Seite geladen, kein Preis · blocked = Bot-Schutz/Rate-Limit · robots = durch robots.txt verboten · timeout = Zeitüberschreitung · error = sonstiger Fehler
